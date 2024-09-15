@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# DBT
+target/
+dbt_packages/
+logs/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials
+*.pem
+*.key
+profiles.yml
+.env
+
+# PDFs and Presentations
+*.pdf
+
+# Large image folders (keep only architecture diagrams)
+Images/
+dataflow_and_viz_screenshots/
+images/0_FYLioK-JRjvQW3iQ.png
+images/bikes.png
+images/integration_test.png
+images/stage.png
+images/streamlit_viz.png
+images/streamlit.png
+
